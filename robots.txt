@@ -1,0 +1,5 @@
+# https://lucidlifeco.com/robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://lucidlifeco.com/sitemap.xml
