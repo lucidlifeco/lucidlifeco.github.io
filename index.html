@@ -108,8 +108,8 @@ nav a.navcta{color:var(--obsidian);background:var(--gold);padding:10px 16px 8px;
 .pull{font-family:var(--display);font-style:normal;font-size:clamp(24px,3.4vw,32px);line-height:1.3;color:var(--parchment);max-width:26ch}
 
 /* approach */
-.approach-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);gap:40px;align-items:center}
-@media (max-width:820px){.approach-top{grid-template-columns:1fr;gap:24px}.approach-top figure{max-width:220px}}
+.approach-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:40px;align-items:center}
+@media (max-width:820px){.approach-top{grid-template-columns:1fr;gap:24px}.approach-top figure{max-width:320px}}
 .approach-top figure{margin:0}
 .sub{font-family:var(--display);font-style:normal;font-size:clamp(22px,3vw,28px);color:var(--gold-soft);margin-top:14px;line-height:1.3}
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
@@ -496,23 +496,39 @@ nav a.navcta{background:#F28C38;color:#13283D}
           <p class="sub">The process gets proven on your pipeline, with your buyers, before your team is asked to run it.</p>
         </div>
         <figure>
-          <svg viewBox="0 0 300 272" role="img" aria-labelledby="ap-t ap-d">
-            <title id="ap-t">The same five deals, all closing</title>
-            <desc id="ap-d">Five deals arrive from the left. All five pass through a gate marked THE PROCESS and all five close, instead of four waiting on one person.</desc>
-            <text class="svgmono" x="6" y="16">YOUR PIPELINE</text>
-            <text class="svgmono" x="294" y="16" text-anchor="end">CLOSED</text>
-            <rect x="120" y="38" width="56" height="174" rx="6" fill="#6CC7B9" opacity=".16" stroke="rgba(108,199,185,.35)" stroke-width="2"/>
-            <g fill="none" stroke="#6CC7B9" stroke-width="3" stroke-linecap="round">
-              <path d="M30 56 L258 56"/><path d="M30 90 L258 90"/><path d="M30 124 L258 124"/><path d="M30 158 L258 158"/><path d="M30 192 L258 192"/>
+          <svg viewBox="0 0 340 196" role="img" aria-labelledby="ap-t ap-d">
+            <title id="ap-t">Two orders compared</title>
+            <desc id="ap-d">The usual order: buy a process, hand it to the team, then hope deals close. My order: run the deals first, write the process from what closed them, then hand it to the team.</desc>
+
+            <text x="8" y="12" style="font-family:var(--mono);letter-spacing:.1em;font-size:11px;fill:#F29A86">THE USUAL ORDER</text>
+            <g fill="none" stroke="#F29A86" stroke-width="2">
+              <rect x="8" y="24" width="90" height="34" rx="5"/>
+              <rect x="125" y="24" width="90" height="34" rx="5"/>
+              <rect x="242" y="24" width="90" height="34" rx="5" stroke-dasharray="5 5" opacity=".6"/>
             </g>
-            <g fill="#13283D" stroke="#6CC7B9" stroke-width="2">
-              <circle cx="30" cy="56" r="5.5"/><circle cx="30" cy="90" r="5.5"/><circle cx="30" cy="124" r="5.5"/><circle cx="30" cy="158" r="5.5"/><circle cx="30" cy="192" r="5.5"/>
+            <g text-anchor="middle" style="font-family:var(--mono);letter-spacing:.1em;font-size:12px;fill:#F29A86">
+              <text x="53" y="46">PROCESS</text><text x="170" y="46">TEAM</text><text x="287" y="46" opacity=".6">DEALS</text>
             </g>
-            <g fill="#6CC7B9">
-              <circle cx="264" cy="56" r="7"/><circle cx="264" cy="90" r="7"/><circle cx="264" cy="124" r="7"/><circle cx="264" cy="158" r="7"/><circle cx="264" cy="192" r="7"/>
+            <g fill="none" stroke="#F29A86" stroke-width="2" stroke-linecap="round">
+              <path d="M102 41 L117 41"/><path d="M112 36 L118 41 L112 46"/>
+              <path d="M219 41 L234 41" opacity=".6"/><path d="M229 36 L235 41 L229 46" opacity=".6"/>
             </g>
-            <text class="svgmono" x="148" y="230" text-anchor="middle">THE PROCESS</text>
-            <text class="svgtxt" x="150" y="262" text-anchor="middle">Five closing without you</text>
+            <text x="8" y="78" style="font-family:var(--mono);letter-spacing:.1em;font-size:11px;fill:#F29A86;opacity:.8">A BINDER NOBODY RUNS</text>
+
+            <text x="8" y="118" style="font-family:var(--mono);letter-spacing:.1em;font-size:11px;fill:#6CC7B9">MY ORDER</text>
+            <g fill="rgba(108,199,185,.14)" stroke="#6CC7B9" stroke-width="2">
+              <rect x="8" y="130" width="90" height="34" rx="5"/>
+              <rect x="125" y="130" width="90" height="34" rx="5"/>
+              <rect x="242" y="130" width="90" height="34" rx="5"/>
+            </g>
+            <g text-anchor="middle" style="font-family:var(--mono);letter-spacing:.1em;font-size:12px;fill:#6CC7B9">
+              <text x="53" y="152">DEALS</text><text x="170" y="152">PROCESS</text><text x="287" y="152">TEAM</text>
+            </g>
+            <g fill="none" stroke="#6CC7B9" stroke-width="2" stroke-linecap="round">
+              <path d="M102 147 L117 147"/><path d="M112 142 L118 147 L112 152"/>
+              <path d="M219 147 L234 147"/><path d="M229 142 L235 147 L229 152"/>
+            </g>
+            <text x="8" y="184" style="font-family:var(--mono);letter-spacing:.1em;font-size:11px;fill:#6CC7B9;opacity:.8">PROVEN BEFORE IT IS HANDED OVER</text>
           </svg>
         </figure>
       </div>
