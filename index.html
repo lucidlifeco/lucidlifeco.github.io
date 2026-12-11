@@ -230,7 +230,7 @@ nav a.navcta{background:#F28C38;color:#13283D}
 .place figcaption{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--parchment-dim);margin-top:10px}
 .faq summary:focus-visible{outline:2px solid #F28C38;outline-offset:4px}
 
-.svcbar{background:var(--obsidian-2);border-bottom:1px solid var(--rule)}
+.svcbar{position:sticky;top:65px;z-index:19;background:var(--obsidian-2);border-bottom:1px solid var(--rule)}
 .svcbar .wrap{display:flex;align-items:center;gap:28px;height:50px;max-width:1080px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
 .svcbar .wrap::-webkit-scrollbar{display:none}
 .svcbar a{color:var(--parchment-dim);text-decoration:none;font-size:14.5px;white-space:nowrap;display:inline-flex;align-items:center;gap:8px;padding:4px 0;border-bottom:2px solid transparent}
@@ -238,6 +238,16 @@ nav a.navcta{background:#F28C38;color:#13283D}
 .svcbar a[aria-current="page"]{color:var(--gold);border-bottom-color:var(--gold)}
 .svcbar .tag{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold-line);border-radius:3px;padding:2px 6px}
 @media(max-width:820px){.svcbar .wrap{gap:20px;height:46px}.svcbar a{font-size:13.5px}}
+
+.arrowlist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:15px;max-width:68ch}
+.arrowlist li{display:flex;gap:14px;color:var(--parchment-dim);line-height:1.55}
+.arrowlist li::before{content:"\2192";color:var(--gold);flex:none;font-family:var(--mono)}
+.arrowlist strong{color:var(--parchment);font-weight:600}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+@media(max-width:820px){.cols2{grid-template-columns:1fr}}
+.cols2 .card{background:var(--obsidian-3);border:1px solid var(--gold-line);border-radius:6px;padding:24px 22px;display:flex;flex-direction:column;gap:11px}
+.cols2 .card h3{font-family:var(--display);font-weight:600;font-size:20px;color:var(--parchment)}
+.cols2 .card p{color:var(--parchment-dim);font-size:15.5px;line-height:1.55}
 </style>
 
 <!-- SEO · canonical, robots, social, structured data -->
@@ -435,7 +445,7 @@ nav a.navcta{background:#F28C38;color:#13283D}
       <div class="copy">
         <div class="eyebrow">For founder-led and owner-led businesses</div>
         <h1>Your best closer is also your bottleneck.</h1>
-        <p class="lede">I close deals inside your business. Then I leave behind the process that closed them.</p>
+        <p class="lede">Nothing closes without you. So the business grows exactly as fast as one person's calendar, and effort does not raise that ceiling.</p>
         <div class="ctas">
           <a class="btn" href="https://calendly.com/hello-lucidlifeco/30min" target="_blank" rel="noopener">Book the Pipeline Review →</a>
         </div>
@@ -472,16 +482,6 @@ nav a.navcta{background:#F28C38;color:#13283D}
     </div>
   </section>
 
-  <section class="proofbar" aria-label="Track record">
-    <div class="wrap">
-      <ul>
-        <li><span class="fig">$0 → $2M</span><span>a company I co-founded, grew and sold</span></li>
-        <li><span class="fig">Top 1%</span><span>producer in every sales role I've held</span></li>
-        <li><span class="fig">12% → 20%</span><span>average margin at a wireless distributor, same customers, same volume</span></li>
-      </ul>
-    </div>
-  </section>
-
   <section class="band" aria-labelledby="sf-h">
     <div class="wrap stack">
       <div>
@@ -502,6 +502,47 @@ nav a.navcta{background:#F28C38;color:#13283D}
         <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M8 7h8M8 12h2M12 12h2M16 12h0M8 16h2M12 16h2M16 16h0"/></svg>
         <p><strong>Try this.</strong> Count the open deals that moved in the last 30 days. Now count how many moved without you in the room. That second number is your ceiling.</p>
       </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cost-h">
+    <div class="wrap stack">
+      <div class="eyebrow">What it costs</div>
+      <h2 id="cost-h" class="sec-h">The ceiling is arithmetic, not attitude.</h2>
+      <p class="sec-p">Take the hours you can genuinely give to selling in a week. Multiply by the weeks you work. Divide by the hours a deal takes you, then multiply by how often you win and what an average deal is worth.</p>
+      <p class="pull">That is the most this business can produce, at full effort, for as long as you are the only one closing.</p>
+      <p class="sec-p">Now put next year's target beside it. Three things live in the gap between those two numbers.</p>
+      <ul class="arrowlist">
+        <li><strong>Revenue that does not exist at any level of effort.</strong> Not revenue you are missing. Revenue your calendar cannot reach, however hard the year goes.</li>
+        <li><strong>The week you stopped taking.</strong> Time away costs you a month of pipeline movement, so eventually you stop going anywhere.</li>
+        <li><strong>What the business is worth to anyone else.</strong> Revenue that depends on the owner gets discounted by every buyer who looks at it. The ceiling is not only this year.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="fix-h">
+    <div class="wrap stack">
+      <div class="eyebrow">The usual fixes</div>
+      <h2 id="fix-h" class="sec-h">You have probably tried at least one of these.</h2>
+      <div class="cols2">
+        <div class="card">
+          <h3>Hire a salesperson</h3>
+          <p>They book meetings and hand the deal back, because there is nothing written down for them to run. You are asking someone to invent your process while carrying a quota. When it does not work, the lesson most owners take is that good salespeople are hard to find. That is the wrong lesson and it is an expensive one.</p>
+        </div>
+        <div class="card">
+          <h3>Sales training</h3>
+          <p>Training teaches a method. It does not tell anyone which deals in your market are worth chasing, what your buyers actually push back on, or where your price holds. It installs a general process on top of nothing specific.</p>
+        </div>
+        <div class="card">
+          <h3>More leads</h3>
+          <p>More leads queue behind the same person. You pay for the pipeline and it still waits on you, and now the backlog is bigger and older.</p>
+        </div>
+        <div class="card">
+          <h3>A CRM</h3>
+          <p>A CRM records what happened. It does not decide which deals are real or what to say when one goes quiet. It makes the bottleneck easier to see and no easier to remove.</p>
+        </div>
+      </div>
+      <p class="sec-p">None of them is a bad idea. Every one of them assumes the thing you are missing already exists.</p>
     </div>
   </section>
 
@@ -567,6 +608,32 @@ nav a.navcta{background:#F28C38;color:#13283D}
         <li><span class="k">05 · Handing it over</span><h3>Why can't anyone else close this?</h3></li>
       </ol>
       <div class="ctas-row"><a class="btn" href="https://calendly.com/hello-lucidlifeco/30min" target="_blank" rel="noopener">Book the Pipeline Review →</a></div>
+    </div>
+  </section>
+
+
+  <section class="band" aria-labelledby="adv-h">
+    <div class="wrap stack">
+      <div class="eyebrow">What changes</div>
+      <h2 id="adv-h" class="sec-h">A sale that repeats is worth more than a founder who closes.</h2>
+      <p class="sec-p">Most owner-led businesses never get this written down. The owner is the best closer, everyone knows it, and nobody has ever had a reason to work out why. That is exactly why it is an advantage and not just a repair.</p>
+      <ul class="arrowlist">
+        <li><strong>You can hire and have it work,</strong> because there is finally something to hand someone on day one.</li>
+        <li><strong>You can be absent without the month being worse,</strong> which is the first thing you will actually feel.</li>
+        <li><strong>You choose which deals to be in</strong> rather than being in all of them. Your attention goes to the ones only you can win.</li>
+        <li><strong>The revenue stops depending on you,</strong> which is the whole difference between a job that pays well and a business somebody would buy.</li>
+      </ul>
+      <p class="pull">Your competitors are still running on one person's stamina. That is a race you win by leaving it.</p>
+    </div>
+  </section>
+
+  <section class="proofbar" aria-label="Track record">
+    <div class="wrap">
+      <ul>
+        <li><span class="fig">$0 → $2M</span><span>a company I co-founded, grew and sold</span></li>
+        <li><span class="fig">Top 1%</span><span>producer in every sales role I've held</span></li>
+        <li><span class="fig">12% → 20%</span><span>average margin at a wireless distributor, same customers, same volume</span></li>
+      </ul>
     </div>
   </section>
 
