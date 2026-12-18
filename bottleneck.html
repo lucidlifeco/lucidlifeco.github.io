@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Founder Bottleneck Audit · What your calendar can actually sell · Lucid Life Co</title>
+<meta name="description" content="Free, no email. Eight numbers you already know. See how much of your revenue depends on you, the most your own calendar can sell, and the gap to your target.">
+<link rel="canonical" href="https://lucidlifeco.com/bottleneck.html">
+<meta name="theme-color" content="#13283D">
+<meta property="og:title" content="Founder Bottleneck Audit · Lucid Life Co">
+<meta property="og:description" content="Your revenue ceiling is arithmetic. Eight numbers, two minutes, no email.">
+<meta property="og:url" content="https://lucidlifeco.com/bottleneck.html">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#13283D; --navy-2:#1C3854; --sand:#F6F3EC; --sand-2:#ECE6D9;
+    --beacon:#F28C38; --ink:#13283D; --muted:#5B6B7B; --line:#D9D2C3; --white:#FFFFFF;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--sand);color:var(--ink);line-height:1.55;font-size:17px}
+  a{color:inherit}
+  .wrap{max-width:780px;margin:0 auto;padding:0 22px}
+
+  header.site{background:var(--navy);color:var(--sand)}
+  header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;padding-top:16px;padding-bottom:16px}
+  .logo{font-weight:800;font-size:22px;text-decoration:none;letter-spacing:-.02em}
+  .logo span{color:var(--beacon)}
+  nav{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px}
+  nav a{text-decoration:none;opacity:.85}
+  nav a:hover,nav a[aria-current]{opacity:1;text-decoration:underline;text-underline-offset:4px}
+  .tag{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--beacon);margin-left:4px}
+
+  .hero{background:var(--navy);color:var(--sand);padding:44px 0 56px}
+  .eyebrow{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--beacon);margin:0 0 14px}
+  h1{font-size:clamp(32px,6vw,48px);line-height:1.08;letter-spacing:-.025em;margin:0 0 16px;font-weight:800}
+  .lede{font-size:19px;max-width:600px;margin:0;opacity:.92}
+
+  section{padding:44px 0}
+  h2{font-size:clamp(24px,4vw,30px);letter-spacing:-.02em;line-height:1.15;margin:0 0 14px;font-weight:800}
+  h3{font-size:18px;margin:0 0 6px;font-weight:700}
+  p{margin:0 0 14px}
+  .muted{color:var(--muted)}
+
+  /* form */
+  .card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:26px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px}
+  @media (max-width:640px){.grid{grid-template-columns:1fr}.card{padding:20px}}
+  .field label{display:block;font-weight:600;font-size:15px;margin-bottom:4px}
+  .field .hint{display:block;font-size:13px;color:var(--muted);margin-bottom:8px;min-height:1em}
+  .inwrap{position:relative;display:flex;align-items:center}
+  .inwrap .pre,.inwrap .suf{position:absolute;color:var(--muted);font-weight:600;pointer-events:none}
+  .inwrap .pre{left:14px}.inwrap .suf{right:14px}
+  input{width:100%;font:inherit;font-size:18px;font-weight:600;color:var(--ink);padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--sand)}
+  input.has-pre{padding-left:30px}input.has-suf{padding-right:40px}
+  input:focus{outline:none;border-color:var(--navy);background:var(--white)}
+  .num{font-variant-numeric:tabular-nums}
+  .privacy{font-size:13px;color:var(--muted);margin:18px 0 0}
+  .stepper-bar{display:none}
+  .stepnav{display:none}
+  form.stepping .grid{display:block}
+  form.stepping .field{display:none}
+  form.stepping .field.active{display:block}
+  form.stepping .field label{font-size:20px;line-height:1.25;margin-bottom:6px}
+  form.stepping .field .hint{font-size:15px;margin-bottom:14px}
+  form.stepping input{font-size:24px;padding:16px 16px}
+  form.stepping input.has-pre{padding-left:34px}
+  form.stepping .stepper-bar{display:block;margin-bottom:18px}
+  .stepper-bar .track{height:6px;background:var(--sand-2);border-radius:3px;overflow:hidden}
+  .stepper-bar .fill{height:100%;background:var(--navy);width:0;transition:width .2s}
+  .stepper-bar .count{font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:8px 0 0}
+  form.stepping .stepnav{display:flex;gap:10px;margin-top:18px}
+  .stepnav button{flex:1;font:inherit;font-weight:700;font-size:16px;padding:14px;border-radius:10px;border:2px solid var(--navy);cursor:pointer}
+  .stepnav .next{background:var(--navy);color:var(--sand)}
+  .stepnav .next:disabled{opacity:.35;cursor:default}
+  .stepnav .back{background:transparent;color:var(--navy);flex:0 0 32%}
+  .stepnav .back[hidden]{display:none}
+  .showall{display:none;background:none;border:0;font:inherit;font-size:14px;color:var(--muted);text-decoration:underline;padding:0;margin-top:14px;cursor:pointer}
+  form.stepping .showall{display:inline-block}
+  .ask{margin:14px 0 0;padding-left:20px}
+  .ask li{margin-bottom:6px}
+
+  /* results */
+  #results{scroll-margin-top:16px}
+  .waiting{border:1.5px dashed var(--line);border-radius:14px;padding:26px;text-align:center;color:var(--muted)}
+  .headline{background:var(--navy);color:var(--sand);border-radius:14px;padding:26px;margin-bottom:18px}
+  .headline .big{font-size:clamp(26px,5vw,36px);font-weight:800;letter-spacing:-.02em;line-height:1.15;margin:0 0 10px}
+  .headline .big em{font-style:normal;color:var(--beacon)}
+  .headline p{margin:0;opacity:.9}
+  .bar{height:14px;background:var(--navy-2);border-radius:7px;overflow:hidden;margin:18px 0 8px;display:flex}
+  .bar i{display:block;height:100%}
+  .bar .b1{background:var(--sand)}.bar .b2{background:#8FA3B7}
+  .legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;opacity:.9}
+  .legend b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+
+  .metrics{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media (max-width:640px){.metrics{grid-template-columns:1fr}}
+  .metric{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+  .metric.key{border:2px solid var(--beacon)}
+  .metric .label{font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+  .metric .value{font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:0 0 6px}
+  .metric .note{font-size:14px;color:var(--muted);margin:0}
+
+  .reading{background:var(--sand-2);border-left:4px solid var(--beacon);border-radius:0 12px 12px 0;padding:18px 20px;margin-top:18px}
+  .reading p:last-child{margin-bottom:0}
+
+  .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+  .btn{display:inline-block;font:inherit;font-weight:700;font-size:15px;text-decoration:none;padding:12px 18px;border-radius:10px;border:2px solid var(--navy);background:var(--navy);color:var(--sand);cursor:pointer}
+  .btn.ghost{background:transparent;color:var(--navy)}
+  .btn.beacon{background:var(--beacon);border-color:var(--beacon);color:var(--navy)}
+
+  /* explainer */
+  .defs{display:grid;gap:18px}
+  .defs div{border-top:1px solid var(--line);padding-top:16px}
+  .three{display:grid;gap:14px;counter-reset:n}
+  .three div{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+  .three div h3::before{counter-increment:n;content:"0" counter(n) " · ";color:var(--beacon)}
+
+  .cta{background:var(--navy);color:var(--sand)}
+  .cta .btn{border-color:var(--sand)}
+  .cta .btn.ghost{color:var(--sand)}
+  footer{padding:28px 0 40px;font-size:14px;color:var(--muted)}
+
+  .gate{background:var(--white);border:2px solid var(--navy);border-radius:14px;padding:24px;margin-top:26px}
+  .gate-h{font-size:22px;letter-spacing:-.01em;margin:0 0 10px}
+  @media print{
+    header.site nav,.actions,.cta,.privacy,.no-print{display:none!important}
+    body{background:#fff;font-size:12pt}
+    .hero{padding:16px 0;background:#fff;color:var(--navy)}
+    .headline{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+    .bar{background:#E5E9EE;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    section{padding:16px 0}
+    .metric,.card{break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="https://lucidlifeco.com/">Lucid<span>.</span></a>
+    <nav aria-label="Services">
+      <a href="https://lucidlifeco.com/pipeline-teardown.html">Pipeline Teardown</a>
+      <a href="https://lucidlifeco.com/sales-process-build.html">Sales Process Build</a>
+      <a href="https://lucidlifeco.com/fractional-sales-execution.html">Fractional Sales Execution</a>
+      <a href="https://lucidlifeco.com/bottleneck.html" aria-current="page">Bottleneck Audit<span class="tag">free</span></a>
+      <a href="https://lucidlifeco.com/deal-autopsy.html">Deal Autopsy<span class="tag">free</span></a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Free · no email required</p>
+    <h1>Your revenue ceiling is arithmetic. Here is yours.</h1>
+    <p class="lede">Eight numbers you already know. Two minutes. See how much of your revenue depends on you, the most your own calendar can sell, and what that leaves short of your target.</p>
+  </div>
+</div>
+
+<main>
+<section aria-labelledby="inputs-h">
+  <div class="wrap">
+    <h2 id="inputs-h">Your numbers</h2>
+    <p class="muted">Use your best estimate. Round numbers are fine. The results fill in as soon as all eight are in.</p>
+
+    <form class="card" id="audit" autocomplete="off" onsubmit="return false">
+      <div class="stepper-bar" aria-hidden="true"><div class="track"><div class="fill" id="stepFill"></div></div><p class="count" id="stepCount"></p></div>
+      <div class="grid">
+        <div class="field">
+          <label for="avgDeal">Average deal size</label>
+          <span class="hint">What a typical closed deal is worth.</span>
+          <div class="inwrap"><span class="pre">$</span><input class="has-pre num" id="avgDeal" inputmode="decimal" placeholder="25,000"></div>
+        </div>
+        <div class="field">
+          <label for="deals">Deals closed in the last 12 months</label>
+          <span class="hint">All of them, by anyone.</span>
+          <div class="inwrap"><input class="num" id="deals" inputmode="numeric" placeholder="20"></div>
+        </div>
+        <div class="field">
+          <label for="mine">Of those, how many you carried to signature</label>
+          <span class="hint">You ran the deal, or nobody would have closed it without you.</span>
+          <div class="inwrap"><input class="num" id="mine" inputmode="numeric" placeholder="16"></div>
+        </div>
+        <div class="field">
+          <label for="hoursPerDeal">Your hours on a typical deal you work</label>
+          <span class="hint">Discovery to decision, win or lose. Calls, prep, proposals, travel.</span>
+          <div class="inwrap"><input class="has-suf num" id="hoursPerDeal" inputmode="decimal" placeholder="12"><span class="suf">hrs</span></div>
+        </div>
+        <div class="field">
+          <label for="weekly">Hours a week you can actually give to selling</label>
+          <span class="hint">After delivery, admin and everything else you own.</span>
+          <div class="inwrap"><input class="has-suf num" id="weekly" inputmode="decimal" placeholder="8"><span class="suf">hrs</span></div>
+        </div>
+        <div class="field">
+          <label for="myRate">Your close rate when you run the deal</label>
+          <span class="hint">Out of every 10 you work, how many sign.</span>
+          <div class="inwrap"><input class="has-suf num" id="myRate" inputmode="decimal" placeholder="40"><span class="suf">%</span></div>
+        </div>
+        <div class="field">
+          <label for="teamRate">Your team's close rate without you</label>
+          <span class="hint">If nobody else closes, enter 0.</span>
+          <div class="inwrap"><input class="has-suf num" id="teamRate" inputmode="decimal" placeholder="10"><span class="suf">%</span></div>
+        </div>
+        <div class="field">
+          <label for="target">Revenue target, next 12 months</label>
+          <span class="hint">The number you actually want to hit.</span>
+          <div class="inwrap"><span class="pre">$</span><input class="has-pre num" id="target" inputmode="decimal" placeholder="750,000"></div>
+        </div>
+      </div>
+      <div class="stepnav">
+        <button type="button" class="back" id="stepBack" hidden>Back</button>
+        <button type="button" class="next" id="stepNext" disabled>Next</button>
+      </div>
+      <button type="button" class="showall" id="showAll">Show all eight at once</button>
+      <p class="privacy">Your numbers stay in this browser. They are never sent or stored. The only way they leave this page is if you press the email button below, which opens your own email app.</p>
+    </form>
+  </div>
+</section>
+
+<section aria-labelledby="results-h" style="padding-top:0">
+  <div class="wrap" id="results">
+    <h2 id="results-h">What they add up to</h2>
+    <div class="waiting" id="waiting">Fill in all eight numbers to see your results.</div>
+
+    <div id="out" hidden>
+      <div class="headline">
+        <p class="big" id="hlBig"></p>
+        <p id="hlSub"></p>
+        <div class="bar" aria-hidden="true"><i class="b1" id="barYou"></i><i class="b2" id="barTeam"></i></div>
+        <div class="legend">
+          <span><b style="background:var(--sand)"></b>Your calendar's ceiling</span>
+          <span><b style="background:#8FA3B7"></b>What your team closes today</span>
+          <span><b style="background:var(--navy-2);border:1px solid #8FA3B7"></b>Short of target</span>
+        </div>
+      </div>
+
+      <div class="metrics">
+        <div class="metric">
+          <p class="label">Founder dependency</p>
+          <p class="value num" id="mDep"></p>
+          <p class="note">Share of last year's deals that needed you to close.</p>
+        </div>
+        <div class="metric">
+          <p class="label">Your calendar's ceiling</p>
+          <p class="value num" id="mCeil"></p>
+          <p class="note" id="mCeilNote"></p>
+        </div>
+        <div class="metric key">
+          <p class="label">The gap</p>
+          <p class="value num" id="mGap"></p>
+          <p class="note" id="mGapNote"></p>
+        </div>
+        <div class="metric key">
+          <p class="label">Selling hours you would need</p>
+          <p class="value num" id="mNeed"></p>
+          <p class="note" id="mNeedNote"></p>
+        </div>
+        <div class="metric">
+          <p class="label">What one selling hour is worth</p>
+          <p class="value num" id="mHour"></p>
+          <p class="note">Revenue each hour of your selling produces, on average. Every hour pulled into delivery or admin costs this much.</p>
+        </div>
+        <div class="metric">
+          <p class="label">The handoff cost</p>
+          <p class="value num" id="mHand"></p>
+          <p class="note" id="mHandNote"></p>
+        </div>
+      </div>
+
+      <div class="reading" id="reading"></div>
+
+      <div class="actions">
+        <button class="btn ghost" type="button" onclick="window.print()">Print or save as PDF</button>
+        <a class="btn ghost" id="mailBtn" href="mailto:cody@lucidlifeco.com">Email your numbers to Cody →</a>
+      </div>
+
+      <div class="gate no-print" id="gate">
+        <p class="eyebrow" style="margin-bottom:8px">Optional</p>
+        <h3 class="gate-h">Want the recommended next steps for your result?</h3>
+        <p>What to do first, in order, for each of the four results above. Most of it you can start this week without spending anything.</p>
+        <p class="muted" style="font-size:14px">Your email address only. You confirm once, then the steps open. After that, an occasional note from me. Unsubscribe any time. Your numbers are not sent.</p>
+        <!-- KIT FORM · paste the JavaScript embed for the "Bottleneck Audit" form inside this div. Nothing else on the page needs to change. -->
+        <div id="kitSlot"><script async data-uid="9a6cfc4b4a" src="https://lucid-life-co.kit.com/9a6cfc4b4a/index.js"></script></div>
+        <p class="muted" id="kitFallback" hidden style="font-size:14px;margin:8px 0 0">Or email <a href="mailto:cody@lucidlifeco.com?subject=Bottleneck%20Audit%20next%20steps">cody@lucidlifeco.com</a> with "next steps" and I will send them.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="why-h">
+  <div class="wrap">
+    <h2 id="why-h">Why this is a calendar problem, not an effort problem</h2>
+    <p>Most founder-led companies hit the same wall. Pipeline moves when the founder is in it. It stalls when they step out. Growth flattens, and it looks like a lead problem or a motivation problem.</p>
+    <p>It is usually neither. If you close most of the deals, your revenue is capped by the hours you can give to selling. More effort can stretch those hours for a while. It cannot multiply them.</p>
+    <p>That is why this page asks for hours and close rates instead of how you feel about your pipeline. The ceiling is division. Once you can see it, you can decide what to do about it.</p>
+  </div>
+</section>
+
+<section aria-labelledby="defs-h" style="padding-top:0">
+  <div class="wrap">
+    <h2 id="defs-h">How each number is worked out</h2>
+    <div class="defs">
+      <div><h3>Founder dependency</h3><p class="muted">Deals you carried ÷ all deals closed. The share of last year's business that only happened because you were in it.</p></div>
+      <div><h3>Your calendar's ceiling</h3><p class="muted">Selling hours a week × 46 working weeks ÷ your hours per deal = deals you can work in a year. × your close rate × average deal size = the most revenue you can personally produce at full effort.</p></div>
+      <div><h3>The gap</h3><p class="muted">Your target, minus your ceiling, minus what your team already closes without you. Revenue your current setup cannot reach at any level of effort.</p></div>
+      <div><h3>Selling hours you would need</h3><p class="muted">The weekly selling hours it would take for you to close the rest of the target yourself, at your current close rate and hours per deal.</p></div>
+      <div><h3>What one selling hour is worth</h3><p class="muted">Your ceiling ÷ your annual selling hours.</p></div>
+      <div><h3>The handoff cost</h3><p class="muted">If you handed every deal you carried last year to your team, at their close rate instead of yours, this is the revenue that would not have closed. It is the price of a handoff that does not work yet.</p></div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="three-h" style="padding-top:0">
+  <div class="wrap">
+    <h2 id="three-h">Three ways out. Only one of them is free.</h2>
+    <p>When the gap is structural, effort doesn't close it. Founders end up choosing one of three.</p>
+    <div class="three">
+      <div><h3>Hire</h3><p class="muted">Bring in a salesperson. It works when there is something written down to hand them. Without that, the new hire is asked to invent your process while carrying a quota, and the handoff cost above is what you pay while they try.</p></div>
+      <div><h3>Build the process</h3><p class="muted">Write down what you do on instinct. Who is worth the time. What gets asked before price comes up. Where the price holds. Then someone other than you can run a deal and close it.</p></div>
+      <div><h3>Stay capped, on purpose</h3><p class="muted">Keep selling yourself and set the target to match your calendar. This is a legitimate choice. It is only expensive when it is made by default.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" aria-labelledby="next-h">
+  <div class="wrap">
+    <h2 id="next-h">Next: find out where your deals are going quiet.</h2>
+    <p>The numbers above show how big the gap is. The Deal Autopsy shows why. Twelve questions against your last lost deal, four minutes, scored. Free, no email.</p>
+    <p>Or bring me your numbers. Thirty minutes, free. If this page already told you what you needed, I will say so and we are done.</p>
+    <div class="actions">
+      <a class="btn beacon" href="https://lucidlifeco.com/deal-autopsy.html">Run the Deal Autopsy →</a>
+      <a class="btn ghost" href="https://calendly.com/hello-lucidlifeco/30min">Book a conversation →</a>
+    </div>
+    <p style="margin-top:18px;opacity:.85">Or email <a href="mailto:cody@lucidlifeco.com">cody@lucidlifeco.com</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Lucid Life Co · Leland, NC · Serving Wilmington and the Cape Fear region in person, founder-led companies remotely · <a href="mailto:cody@lucidlifeco.com">cody@lucidlifeco.com</a> · <a href="https://lucidlifeco.com/privacy.html">Privacy</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var WEEKS = 46;
+  var ids = ["avgDeal","deals","mine","hoursPerDeal","weekly","myRate","teamRate","target"];
+  var el = function(id){ return document.getElementById(id); };
+
+  function parse(v){
+    v = String(v).replace(/[$,%\s]/g,"");
+    if (/^\d*\.?\d*[kK]$/.test(v)) return parseFloat(v)*1e3;
+    if (/^\d*\.?\d*[mM]$/.test(v)) return parseFloat(v)*1e6;
+    return v === "" ? NaN : Number(v);
+  }
+  function money(n){
+    var a = Math.abs(n), s = n < 0 ? "-" : "";
+    if (a >= 1e6) return s + "$" + (a/1e6).toFixed(a >= 1e7 ? 1 : 2).replace(/\.?0+$/,"") + "M";
+    if (a >= 1e4) return s + "$" + Math.round(a/1e3) + "K";
+    return s + "$" + Math.round(a).toLocaleString("en-US");
+  }
+  function pct(n){ return Math.round(n*100) + "%"; }
+  function hrs(n){ return n >= 100 ? Math.round(n) : (Math.round(n*10)/10); }
+
+  function calc(){
+    var v = {};
+    for (var i=0;i<ids.length;i++){ v[ids[i]] = parse(el(ids[i]).value); }
+    var ok = ids.every(function(k){ return isFinite(v[k]) && v[k] >= 0; })
+      && v.avgDeal > 0 && v.deals > 0 && v.hoursPerDeal > 0 && v.weekly > 0 && v.myRate > 0 && v.target > 0;
+    if (!ok){ el("out").hidden = true; el("waiting").hidden = false; return; }
+
+    var A = v.avgDeal, N = v.deals, F = Math.min(v.mine, N), H = v.hoursPerDeal, W = v.weekly;
+    var cf = Math.min(v.myRate,100)/100, ct = Math.min(v.teamRate,100)/100, T = v.target;
+
+    var dep = F / N;
+    var annualHours = W * WEEKS;
+    var dealsWorked = annualHours / H;
+    var ceiling = dealsWorked * cf * A;
+    var teamRev = (N - F) * A;
+    var reach = ceiling + teamRev;
+    var gap = T - reach;
+    var hourValue = ceiling / annualHours;
+    var handoff = cf > 0 ? F * Math.max(0, 1 - ct/cf) * A : 0;
+    var needFromYou = Math.max(0, T - teamRev);
+    var needWeekly = (needFromYou / A) / cf * H / WEEKS;
+
+    el("mDep").textContent = pct(dep);
+    el("mCeil").textContent = money(ceiling);
+    el("mCeilNote").textContent = Math.round(dealsWorked) + " deals worked a year at " + hrs(H) + " hours each, closing " + pct(cf) + " of them.";
+    el("mGap").textContent = gap > 0 ? money(gap) : "None";
+    el("mGapNote").textContent = gap > 0
+      ? "Revenue your calendar and your current team cannot reach at any level of effort."
+      : "Your calendar plus your team can reach the target, with " + money(-gap) + " of room.";
+    el("mNeed").textContent = hrs(needWeekly) + " hrs/wk";
+    el("mNeedNote").textContent = "You give selling " + hrs(W) + " today. " + (needWeekly > W
+      ? "That is " + hrs(needWeekly - W) + " more hours a week, every week, to hit the target yourself."
+      : "You have enough hours, if every one of them goes to selling.");
+    el("mHour").textContent = money(hourValue);
+    el("mHand").textContent = money(handoff);
+    var noTeam = ct === 0;
+    el("mHandNote").textContent = noTeam
+      ? "Nobody else closes today. Every deal you carried last year disappears without you."
+      : ct >= cf
+        ? "Your team closes as well as you do. The handoff already works."
+        : "What last year's " + Math.round(F) + " founder-carried deals would have lost at your team's " + pct(ct) + " close rate instead of your " + pct(cf) + ".";
+
+    var big, sub;
+    if (gap > 0){
+      big = "You want " + money(T) + ". Your current setup tops out at <em>" + money(reach) + "</em>.";
+      sub = "That leaves " + money(gap) + " short, and " + pct(dep) + " of last year's deals needed you to close.";
+    } else {
+      big = "Your target fits your calendar. <em>Just.</em>";
+      if (-gap > T*0.25) big = "Your target fits your calendar, with room to spare.";
+      sub = "The ceiling is " + money(reach) + " against a target of " + money(T) + ". The question is what happens when you want more.";
+    }
+    el("hlBig").innerHTML = big;
+    el("hlSub").textContent = sub;
+
+    var scale = Math.max(T, reach);
+    el("barYou").style.width = Math.min(100, ceiling/scale*100) + "%";
+    el("barTeam").style.width = Math.min(100, teamRev/scale*100) + "%";
+
+    var r = [], qs = [];
+    if (gap > 0 && (dep >= 0.6 || noTeam)){
+      r.push("<p><strong>The bottleneck is you, and it is structural.</strong> Most of the business runs through your calendar, and your calendar cannot reach the target. Working harder moves the ceiling a little. It does not remove it.</p>");
+      r.push(noTeam
+        ? "<p>Nobody else closes yet, so the first fix is not a hire. A new person needs something written down to run. Without it, they inherit the gap instead of closing it.</p>"
+        : "<p>The handoff cost says the fix is not simply a hire. Until what you do on instinct is written down, a new person inherits the gap instead of closing it.</p>");
+      qs = ["What did I ask on my last three wins before price came up?",
+            "Who do I say no to, and could I write that in one sentence?",
+            "Which part of a deal could someone else run next month if it were written down?"];
+    } else if (gap > 0){
+      r.push("<p><strong>Your team carries real weight, and there is still a gap.</strong> The work is lifting their close rate closer to yours. Each point they gain is worth more than another hour from you.</p>");
+      qs = ["What is one question I always ask that my team doesn't?",
+            "Do their lost deals die earlier in the sale than mine do?",
+            "What do they say when a buyer asks for a discount?"];
+    } else if (dep >= 0.6 || noTeam){
+      r.push("<p><strong>You can hit this target. Only by being in nearly every deal.</strong> That holds until you are sick, on vacation, or pulled into delivery. Then pipeline stalls, because it has nowhere else to go.</p>");
+      qs = ["Which open deals would stall if I disappeared for two weeks?",
+            "Which single step in a deal only I can do today?",
+            "Are my selling hours on the calendar, or do they get whatever is left?"];
+    } else {
+      r.push("<p><strong>This target fits.</strong> The test comes when you raise it. Run the numbers again with next year's real ambition and watch what happens to the selling hours you would need.</p>");
+      qs = ["What number would I set if nothing held me back?",
+            "Which selling hours am I not willing to give up as we grow?",
+            "What would break first if deal volume doubled?"];
+    }
+    r.push("<p style=\"margin:14px 0 0\"><strong>Three questions to ask yourself this week</strong></p><ol class=\"ask\">" + qs.map(function(q){ return "<li>" + q + "</li>"; }).join("") + "</ol>");
+    var carried = F * A;
+    if (carried > ceiling * 1.1){
+      r.push("<p class=\"muted\" style=\"margin-top:10px\"><strong>One check.</strong> Last year you personally closed " + money(carried) + ", more than this ceiling of " + money(ceiling) + ". So either your selling hours a week are set too low, or your hours per deal too high. Adjust whichever feels off. The ceiling is only as true as those two numbers.</p>");
+    }
+    el("reading").innerHTML = r.join("");
+
+    var body = [
+      "Hi Cody,", "",
+      "I ran the Bottleneck Audit. My numbers:", "",
+      "Average deal: " + money(A),
+      "Deals closed last 12 months: " + N + " (" + Math.round(F) + " carried by me)",
+      "My hours per deal: " + hrs(H) + " · selling hours a week: " + hrs(W),
+      "Close rate · me " + pct(cf) + " · team " + pct(ct),
+      "Target: " + money(T), "",
+      "What it showed:",
+      "Founder dependency " + pct(dep) + " · calendar ceiling " + money(ceiling) + " · gap " + (gap > 0 ? money(gap) : "none"),
+      "Selling hours needed " + hrs(needWeekly) + "/wk · handoff cost " + money(handoff), ""
+    ].join("\n");
+    el("mailBtn").href = "mailto:cody@lucidlifeco.com?subject=" + encodeURIComponent("My Bottleneck Audit numbers") + "&body=" + encodeURIComponent(body);
+
+    el("out").hidden = false; el("waiting").hidden = true;
+  }
+
+  ids.forEach(function(k){ el(k).addEventListener("input", calc); el(k).addEventListener("blur", calc); });
+
+  // Phone-first: one number per screen on narrow screens.
+  var form = el("audit"), fields = Array.prototype.slice.call(form.querySelectorAll(".field")), cur = 0;
+  function valid(i){
+    var v = parse(el(ids[i]).value);
+    if (!isFinite(v) || v < 0) return false;
+    if (["teamRate"].indexOf(ids[i]) === -1 && ids[i] !== "mine" && v === 0) return false;
+    return true;
+  }
+  function show(i, noFocus){
+    cur = i;
+    fields.forEach(function(f, j){ f.classList.toggle("active", j === i); });
+    el("stepFill").style.width = ((i + 1) / fields.length * 100) + "%";
+    el("stepCount").textContent = (i + 1) + " of " + fields.length;
+    el("stepBack").hidden = i === 0;
+    el("stepNext").textContent = i === fields.length - 1 ? "See my results" : "Next";
+    el("stepNext").disabled = !valid(i);
+    if (!noFocus) setTimeout(function(){ el(ids[i]).focus(); }, 30);
+  }
+  function next(){
+    if (!valid(cur)) return;
+    if (cur < fields.length - 1) show(cur + 1);
+    else { calc(); el("results").scrollIntoView({behavior:"smooth", block:"start"}); }
+  }
+  function useStepper(on){
+    form.classList.toggle("stepping", on);
+    if (on) show(cur, true);
+  }
+  ids.forEach(function(k, i){
+    el(k).setAttribute("enterkeyhint", i === ids.length - 1 ? "done" : "next");
+    el(k).addEventListener("input", function(){ if (i === cur) el("stepNext").disabled = !valid(i); });
+    el(k).addEventListener("keydown", function(e){ if (e.key === "Enter" && form.classList.contains("stepping")){ e.preventDefault(); next(); } });
+  });
+  el("stepNext").addEventListener("click", next);
+  el("stepBack").addEventListener("click", function(){ if (cur > 0) show(cur - 1); });
+  el("showAll").addEventListener("click", function(){ useStepper(false); });
+  if (window.matchMedia("(max-width:640px)").matches) useStepper(true);
+  // If no Kit form has rendered in the slot, show the email fallback so the offer never dead-ends.
+  setTimeout(function(){
+    var slot = el("kitSlot");
+    if (!slot.querySelector("form")) el("kitFallback").hidden = false;
+  }, 4000);
+})();
+</script>
+</body>
+</html>
